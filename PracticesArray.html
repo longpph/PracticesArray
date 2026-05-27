@@ -1,0 +1,66 @@
+<!Doctype html>
+<html lang="vi">
+    <head>
+        <meta charset="utf-8">
+        <title>PracticesArray</title>
+    </head>
+    <body>
+        <script>
+            // Bài 1:
+            document.write('Bài 1 <br>');
+            let a = [
+                [1, 2, 1, 24],
+                [8, 11, 9, 4],
+                [7, 0, 7, 27],
+                [7, 4, 28, 14],
+                [3, 10, 26, 7]
+            ];
+            for (i=0; i<a.length; i++){
+                document.write('row ' + i + ": [ ");
+                for(j=0; j<a[i].length; j++){
+                    document.write(a[i][j] + "&nbsp &nbsp");
+                }
+                document.write("]<br>");
+            }
+
+            // Bài 2:
+            document.write('Bài 2 <br>');
+            let b = [ 'c', 's', 'c', '2', '6', '1' ]
+            let ketqua = [];
+            for (let i = b.length -1; i>= 0; i--){
+                ketqua.push(b[i]);
+            }
+            ketqua = ketqua.join("");
+            document.write('Mảng sau khi đảo ngược: ' + ketqua + '<br>');
+
+            // Bài 3:
+            let c = ['a', '5', 'b', '2', '8', 'g', '0', 'z', '9', 'x'];
+            let kichThuoc = c.length;
+            let soLuongChuSo = 0;
+            for (let i = 0; i < kichThuoc; i++) {
+                if (c[i] >= '0' && c[i] <= '9') {
+                    soLuongChuSo++;
+                }
+            }
+            document.write('Số lượng ký tự chữ số trong mảng: ' + soLuongChuSo + '<br>');
+
+            // Bài 4
+            let soLuongKyTu = 0;
+            for (let i = 0; i < kichThuoc; i++) {
+                if ((c[i] >= 'a' && c[i] <= 'z') || (c[i] >= 'A' && c[i] <= 'Z')) {
+                    soLuongKyTu++;
+                }
+            }
+            document.write('Số lượng ký tự chữ cái trong mảng: ' + soLuongKyTu + '<br>');
+
+            // Bài 6
+            let d = ['a', '5', '-', '2', '8', 'g', '0', '-', '9', 'x'];
+            for (let i = 0; i<d.length; i++){
+                if(d[i] === '-'){
+                    d[i] = '_';
+                }
+            }
+            document.write('Mảng sau khi đổi: ' + d);
+        </script>
+    </body>
+</html>
